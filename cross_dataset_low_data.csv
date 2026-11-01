@@ -1,0 +1,17 @@
+model,n_train,cifar10,fashion,mnist
+cls_dense,500,protocol-dependent: no claim,inconclusive,protocol-dependent: no claim
+cls_dense,1000,protocol-dependent: no claim,inconclusive,inconclusive
+cls_dense,2000,protocol-dependent: no claim,inconclusive,protocol-dependent: no claim
+cls_dense,4000,inconclusive,inconclusive,protocol-dependent: no claim
+cls_matched,500,protocol-dependent: no claim,inconclusive,inconclusive
+cls_matched,1000,protocol-dependent: no claim,inconclusive,inconclusive
+cls_matched,2000,protocol-dependent: no claim,protocol-dependent: no claim,inconclusive
+cls_matched,4000,protocol-dependent: no claim,inconclusive,inconclusive
+hqnn_noent,500,protocol-dependent: no claim,inconclusive,inconclusive
+hqnn_noent,1000,different (better than hqnn),inconclusive,different (better than hqnn)
+hqnn_noent,2000,protocol-dependent: no claim,inconclusive,different (better than hqnn)
+hqnn_noent,4000,protocol-dependent: no claim,protocol-dependent: no claim,inconclusive
+no_middle,500,different (better than hqnn),inconclusive,protocol-dependent: no claim
+no_middle,1000,protocol-dependent: no claim,inconclusive,inconclusive
+no_middle,2000,protocol-dependent: no claim,inconclusive,different (better than hqnn)
+no_middle,4000,inconclusive,inconclusive,inconclusive

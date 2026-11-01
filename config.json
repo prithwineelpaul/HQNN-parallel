@@ -1,0 +1,137 @@
+{
+  "results_dir": "./hqnn_benchmark_results",
+  "data_root": "./data",
+  "notebook_path": "HQNN_Parallel_Benchmark.ipynb",
+  "allow_tf32": false,
+  "save_weights": true,
+  "epoch_ckpt_min_n_train": 16000,
+  "sim_backend": "torch",
+  "sim_dtype": "complex64",
+  "n_qubits": 5,
+  "n_layers": 3,
+  "n_circuits": 4,
+  "quantum_init": "uniform",
+  "dropout": 0.25,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 100,
+  "patience": 10,
+  "min_delta": 0.0001,
+  "lr_patience": 3,
+  "lr_factor": 0.5,
+  "fixed_epochs": 50,
+  "val_size": 5000,
+  "main_n_train": 4000,
+  "main_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "main_models": [
+    "hqnn",
+    "hqnn_noent",
+    "hqnn_frozen",
+    "hqnn_smallinit",
+    "cls_dense",
+    "cls_sin",
+    "cls_matched",
+    "no_middle"
+  ],
+  "main_protocols": [
+    "es",
+    "fixed"
+  ],
+  "reference_model": "hqnn",
+  "baseline_model": "cls_dense",
+  "scaling_n_train": [
+    500,
+    1000,
+    2000,
+    4000,
+    8000,
+    16000,
+    32000,
+    55000
+  ],
+  "scaling_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "scaling_models": [
+    "hqnn",
+    "hqnn_noent",
+    "cls_matched",
+    "cls_dense",
+    "no_middle"
+  ],
+  "scaling_fixed_n_train": [
+    500,
+    1000,
+    2000,
+    4000
+  ],
+  "extra_datasets": {
+    "fashion": {
+      "scaling_n_train": [
+        500,
+        1000,
+        2000,
+        4000,
+        8000,
+        16000,
+        32000,
+        55000
+      ]
+    },
+    "cifar10": {
+      "scaling_n_train": [
+        500,
+        1000,
+        2000,
+        4000,
+        8000,
+        16000,
+        32000,
+        45000
+      ]
+    }
+  },
+  "equivalence_margin_extra": {
+    "fashion": 0.005,
+    "cifar10": 0.01
+  },
+  "quanv_n_train": [
+    600,
+    4000
+  ],
+  "quanv_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "quanv_models": [
+    "quanv",
+    "quanv_noent",
+    "quanv_frozen",
+    "conv_tanh"
+  ],
+  "quanv_lr": 0.01,
+  "quanv_weight_decay": 0.0,
+  "equivalence_margin": 0.003,
+  "alpha": 0.05,
+  "timing_batches": 20,
+  "cfg_id": "v3-21b5bf3d00"
+}

@@ -1,0 +1,5 @@
+configuration,ms_per_step,relative_to_cls_dense
+classical (cls_dense),4.653080028947443,1.0
+classical (cls_matched),2.8995500528253615,0.6231463965345249
+HQNN - torch simulator,11.832924978807569,2.5430306173960764
+HQNN - PennyLane default.qubit,99.17761497199535,21.314401290112773

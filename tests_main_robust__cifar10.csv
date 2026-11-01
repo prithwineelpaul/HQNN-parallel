@@ -1,0 +1,8 @@
+model,mean_diff_es,verdict_es,mean_diff_fixed,verdict_fixed,robust_verdict
+cls_dense,0.004730010032653808,inconclusive,0.004710006713867188,inconclusive,inconclusive
+cls_matched,-0.003619992733001709,inconclusive,0.00466001033782959,inconclusive,inconclusive
+cls_sin,0.0061599969863891605,inconclusive,0.007840007543563843,inconclusive,inconclusive
+hqnn_frozen,-0.004030001163482666,inconclusive,-0.01150999665260315,different (worse than hqnn),protocol-dependent: no claim
+hqnn_noent,0.009400010108947754,inconclusive,0.012160003185272217,different (better than hqnn),protocol-dependent: no claim
+hqnn_smallinit,-0.0010699987411499023,inconclusive,-8.999705314636231e-05,equivalent within ±1.0 pp,protocol-dependent: no claim
+no_middle,0.009350007772445679,inconclusive,0.009280014038085937,different (better than hqnn),protocol-dependent: no claim

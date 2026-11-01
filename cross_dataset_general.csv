@@ -1,0 +1,8 @@
+model,mnist,fashion,cifar10,general verdict
+cls_dense,equivalent,equivalent,inconclusive,dataset-dependent
+cls_matched,equivalent,protocol-dependent,inconclusive,dataset-dependent
+cls_sin,equivalent,equivalent,inconclusive,dataset-dependent
+hqnn_frozen,equivalent,equivalent,protocol-dependent,dataset-dependent
+hqnn_noent,equivalent,protocol-dependent,protocol-dependent,dataset-dependent
+hqnn_smallinit,equivalent,protocol-dependent,protocol-dependent,dataset-dependent
+no_middle,protocol-dependent,protocol-dependent,protocol-dependent,protocol-dependent

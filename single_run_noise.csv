@@ -1,0 +1,6 @@
+,value
+"single-run gap, mean (pp)",-0.05471250000000007
+"single-run gap, SD (pp)",0.28594274865176333
+P(HQNN ahead in a single run),0.3804
+P(single run deviates >= 0.20 pp from the true gap),0.474
+"seed-to-seed SD of the gap, full 10k test (pp)",0.18282040991340537

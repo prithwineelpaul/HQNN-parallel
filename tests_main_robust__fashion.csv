@@ -1,0 +1,8 @@
+model,mean_diff_es,verdict_es,mean_diff_fixed,verdict_fixed,robust_verdict
+cls_dense,-0.0007799923419952393,equivalent within ±0.5 pp,0.0012000024318695069,equivalent within ±0.5 pp,equivalent within ±0.5 pp
+cls_matched,-0.004490005970001221,inconclusive,0.0015600085258483886,equivalent within ±0.5 pp,protocol-dependent: no claim
+cls_sin,-0.0014599978923797608,equivalent within ±0.5 pp,0.0018600046634674073,equivalent within ±0.5 pp,equivalent within ±0.5 pp
+hqnn_frozen,0.0003300011157989502,equivalent within ±0.5 pp,-0.00055999755859375,equivalent within ±0.5 pp,equivalent within ±0.5 pp
+hqnn_noent,0.0012800097465515137,inconclusive,0.0024300038814544676,equivalent within ±0.5 pp,protocol-dependent: no claim
+hqnn_smallinit,-0.0016499996185302735,inconclusive,0.0006500065326690673,equivalent within ±0.5 pp,protocol-dependent: no claim
+no_middle,0.0014000058174133301,inconclusive,0.002130007743835449,equivalent within ±0.5 pp,protocol-dependent: no claim
