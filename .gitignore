@@ -1,0 +1,8 @@
+# datasets downloaded by torchvision
+data/
+# the notebook's working output folder (copy published results into results/)
+hqnn_benchmark_results/
+smoke.ipynb
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
