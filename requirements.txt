@@ -1,0 +1,10 @@
+# Install PyTorch (with CUDA) first, from https://pytorch.org/get-started/locally/
+torch
+torchvision
+pennylane>=0.45
+numpy
+pandas
+scipy
+matplotlib
+jupyter
+nbconvert
